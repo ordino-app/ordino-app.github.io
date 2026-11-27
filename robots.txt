@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ordino-app.github.io/ordino/sitemap.xml
